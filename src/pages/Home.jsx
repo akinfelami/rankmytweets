@@ -5,7 +5,7 @@ import Card from '@mui/material/Card';
 import Forms from '../components/Forms.jsx';
 import CardActions from '@mui/material/CardActions';
 import CardContent from '@mui/material/CardContent';
-import { alpha } from '@material-ui/core/styles/colorManipulator';
+import { alpha } from '@mui/material/styles';
 import { Box, Typography, Button } from '@mui/material';
 
 function Home(props) {

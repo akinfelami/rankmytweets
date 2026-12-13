@@ -8,6 +8,8 @@ A python bot that searches 100 of a user's most recents tweets and returns the m
 
 ## How to run
 
+Requires Node.js 20.19+ (or 22.12+) and Python 3.10+.
+
 ###### install packages
 
 ```
@@ -23,6 +25,8 @@ python server.py
 ```
 
 Visit `http://localhost:5000/` in your browser to see the app.
+
+For frontend development with hot reload, run `python server.py` and `npm start` side by side, then visit `http://localhost:3000/` (API requests are proxied to Flask on port 5000).
 
 ## Screenshot from app
 
